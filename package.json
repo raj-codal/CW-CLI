@@ -1,0 +1,9 @@
+{
+  "name": "clockwork-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": { "cw": "./cw.mjs" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=24.2" }
+}
